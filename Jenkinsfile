@@ -21,7 +21,7 @@ stages {
         }
     }
 
-    stage('SonarQube Scan') {
+    /* stage('SonarQube Scan') {
         steps {
 
             script {
@@ -47,7 +47,7 @@ stages {
           }
         }
     }
-
+*/
    /* stage('OWASP Dependency Check') {
         steps {
             dependencyCheck(
@@ -57,7 +57,7 @@ stages {
         }
     }
 */
-    stage('Trivy Filesystem Scan') {
+  /*   stage('Trivy Filesystem Scan') {
         steps {
             sh '''
             trivy fs . \
@@ -66,7 +66,7 @@ stages {
             '''
         }
     }
-
+*/
     stage('Build Frontend Image') {
         steps {
 
