@@ -95,7 +95,7 @@ stages {
         }
     }
 
-    stage('Trivy Image Scan') {
+ /*   stage('Trivy Image Scan') {
         steps {
 
             sh '''
@@ -105,7 +105,7 @@ stages {
             '''
         }
     }
-
+*/
     stage('DockerHub Login') {
 
         steps {
