@@ -10,6 +10,8 @@ environment {
     IMAGE_TAG = "${BUILD_NUMBER}"
 
     SONAR_HOST_URL = "http://localhost:9000"
+
+    KUBECONFIG = "/var/lib/jenkins/.kube/config"
 }
 
 stages {
