@@ -155,8 +155,6 @@ stages {
 
             sh '''
 
-            kubectl apply -f k8s/namespace.yaml 
-
             kubectl apply -f k8s/mongodb-pvc.yaml
 
             kubectl apply -f k8s/mongodb-deployment.yaml
